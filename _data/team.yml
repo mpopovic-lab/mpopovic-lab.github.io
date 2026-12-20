@@ -5,19 +5,19 @@
   photo: "/assets/images/team/rocio-besana.jpg"
   alt: "Profile image placeholder for Rocio Besana"
   role: "PhD student"
-  role_hr: "Doktorski studij"
+  role_hr: "Doktorandica"
   affiliations: [mpi]
 - name: "Kartik Chhajed"
   photo: "/assets/images/team/kartik-chhajed.jpg"
   alt: "Kartik Chhajed"
   role: "Former PhD student"
-  role_hr: "Završen doktorski studij"
+  role_hr: "Bivši doktorand"
   affiliations: [mpi]
 - name: "Pawel Korzeb"
   photo: "/assets/images/team/pawel-korzeb.jpg"
   alt: "Pawel Korzeb"
   role: "PhD student"
-  role_hr: "Doktorski studij"
+  role_hr: "Doktorand"
   affiliations: [mpi]
 - name: "Marko Popović"
   photo: "/assets/images/photo_cbg.jpg"
@@ -35,13 +35,13 @@
   photo: "/assets/images/team/suganthan-senthilkumar.jpg"
   alt: "Suganthan S"
   role: "PhD student"
-  role_hr: "Doktorski studij"
+  role_hr: "Doktorand"
   affiliations: [mpi]
 - name: "Ali Tahaei"
   photo: "/assets/images/team/ali-tahaei.jpg"
   alt: "Ali Tahaei"
   role: "PhD student"
-  role_hr: "Doktorski studij"
+  role_hr: "Doktorand"
   affiliations: [mpi]
 - name: "Sifan Yin"
   photo: "/assets/images/team/sifan-yin.jpg"

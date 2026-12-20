@@ -7,6 +7,12 @@ classes: wide
 published: true
 ---
 
-Our study [*Apical extracellular matrix regulates fold morphogenesis in the Drosophila wing disc*](https://doi.org/10.1016/j.cub.2026.10.034), led by Jana F. Fuhrmann and Vincenzo Maria Schimmenti, was published online in *Current Biology* on 9 November.
+Our study in *Current Biology* shows that the apical extracellular matrix holds the folds of the developing fruit fly wing in shape, and that its removal at metamorphosis allows the folds to open.
 
-Using 3D imaging, mechanical modelling and genetic perturbations, we found that the apical extracellular matrix bridges the two sides of tissue folds and helps hold them in shape. When the matrix was kept in place as the fly entered pupation, the folds did not unfold normally.
+The wing disc, the larval precursor of the fly wing, grows a stereotypic set of folds over two to three days and opens them within hours at metamorphosis. We asked what stabilises the folds during growth and what releases them at metamorphosis.
+
+The shape of the folds was measured in 3D images of wing discs from larval growth to metamorphosis. Using electron microscopy, live imaging and quantitative image analysis, we found a fibrous extracellular matrix on the apical side of the tissue that physically connects the two opposing sides of each fold. A mechanical model of a fold, with the matrix represented as an adhesive layer, predicted that the matrix is removed before the fold opens. Genetic perturbations and the analysis of the resulting fold shapes confirmed this prediction. Folds that lost the matrix during larval growth developed abnormal shapes. When the matrix stayed in place at metamorphosis, the affected fold opened late and the adult wing was curved. These results show that the matrix is required for the normal shape of the folds during growth, and that the removal of the matrix is required for their timely opening.
+
+The apical extracellular matrix therefore acts as a temporary scaffold. The scaffold stabilises a fold while the tissue grows, and its removal at metamorphosis allows the wing to unfold and flatten.
+
+[Read the study in *Current Biology*.](https://doi.org/10.1016/j.cub.2026.10.034)

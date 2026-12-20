@@ -24,7 +24,7 @@ classes: wide
     <img class="team-avatar team-photo" src="{{ '/assets/images/team/kartik-chhajed.jpg' | relative_url }}" alt="Kartik Chhajed">
     <div class="team-person__body">
       <h2>Kartik Chhajed</h2>
-      <p>PhD student</p>
+      <p>Former PhD student</p>
       <div class="team-affiliations" aria-label="Affiliation">
         <span class="team-affiliation team-affiliation--mpi">MPI-PKS · Dresden</span>
       </div>

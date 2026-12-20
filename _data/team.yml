@@ -1,0 +1,51 @@
+# Team roster, shown on /team/ and /hr/team/ in this order.
+# role is the English label, role_hr the Croatian one. affiliations lists
+# mpi and/or irb. alt is the text alternative of the photo.
+- name: "Rocio Besana"
+  photo: "/assets/images/team/rocio-besana.jpg"
+  alt: "Profile image placeholder for Rocio Besana"
+  role: "PhD student"
+  role_hr: "Doktorski studij"
+  affiliations: [mpi]
+- name: "Kartik Chhajed"
+  photo: "/assets/images/team/kartik-chhajed.jpg"
+  alt: "Kartik Chhajed"
+  role: "Former PhD student"
+  role_hr: "Završen doktorski studij"
+  affiliations: [mpi]
+- name: "Pawel Korzeb"
+  photo: "/assets/images/team/pawel-korzeb.jpg"
+  alt: "Pawel Korzeb"
+  role: "PhD student"
+  role_hr: "Doktorski studij"
+  affiliations: [mpi]
+- name: "Marko Popović"
+  photo: "/assets/images/photo_cbg.jpg"
+  alt: "Marko Popović"
+  role: "Group leader"
+  role_hr: "Voditelj grupe"
+  affiliations: [mpi, irb]
+- name: "Vincenzo Schimmenti"
+  photo: "/assets/images/team/vincenzo-schimmenti.jpg"
+  alt: "Vincenzo Schimmenti"
+  role: "Postdoctoral researcher · Humboldt Fellow"
+  role_hr: "Poslijedoktorsko istraživanje · Humboldtova stipendija"
+  affiliations: [mpi]
+- name: "Suganthan S"
+  photo: "/assets/images/team/suganthan-senthilkumar.jpg"
+  alt: "Suganthan S"
+  role: "PhD student"
+  role_hr: "Doktorski studij"
+  affiliations: [mpi]
+- name: "Ali Tahaei"
+  photo: "/assets/images/team/ali-tahaei.jpg"
+  alt: "Ali Tahaei"
+  role: "PhD student"
+  role_hr: "Doktorski studij"
+  affiliations: [mpi]
+- name: "Sifan Yin"
+  photo: "/assets/images/team/sifan-yin.jpg"
+  alt: "Sifan Yin"
+  role: "Marie Curie Fellow"
+  role_hr: "Stipendija Marie Curie"
+  affiliations: [mpi]

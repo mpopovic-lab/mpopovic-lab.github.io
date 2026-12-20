@@ -1,0 +1,27 @@
+{%- comment -%}
+  Address of the same page in the other language. A Croatian page lives at
+  the English address with /hr in front. `translation: /some/url/` in the
+  front matter overrides this rule. A page without a twin points to the
+  home page of the other language.
+  Sets: alt_lang, alt_url.
+{%- endcomment -%}
+{%- include lang.html -%}
+{%- if lang == "hr" -%}
+  {%- assign alt_lang = "en" -%}
+  {%- assign alt_home = "/" -%}
+  {%- assign alt_url = page.url | remove_first: "/hr" -%}
+{%- else -%}
+  {%- assign alt_lang = "hr" -%}
+  {%- assign alt_home = "/hr/" -%}
+  {%- assign alt_url = page.url | prepend: "/hr" -%}
+{%- endif -%}
+{%- if page.translation -%}
+  {%- assign alt_url = page.translation -%}
+{%- endif -%}
+{%- assign alt_doc = site.pages | where: "url", alt_url | first -%}
+{%- unless alt_doc -%}
+  {%- assign alt_doc = site.documents | where: "url", alt_url | first -%}
+{%- endunless -%}
+{%- unless alt_doc -%}
+  {%- assign alt_url = alt_home -%}
+{%- endunless -%}

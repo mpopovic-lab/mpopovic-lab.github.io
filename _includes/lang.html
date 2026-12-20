@@ -1,0 +1,13 @@
+{%- comment -%}
+  Language of the current page. Croatian pages carry `lang: hr` and
+  `locale: hr-HR` (set in _config.yml defaults), all other pages are English.
+  Sets: lang, ui (the UI strings of that language), home_url, site_title.
+{%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign ui = site.data.ui-text[page.locale] | default: site.data.ui-text[site.locale] -%}
+{%- if lang == "hr" -%}
+  {%- assign home_url = "/hr/" -%}
+{%- else -%}
+  {%- assign home_url = "/" -%}
+{%- endif -%}
+{%- assign site_title = ui.site_title | default: site.title -%}

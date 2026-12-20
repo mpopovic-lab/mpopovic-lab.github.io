@@ -1,12 +1,15 @@
 ---
 layout: archive
 ---
+{%- include lang.html -%}
 
 {{ content }}
 
-<h3 class="archive__subtitle">{{ site.data.ui-text[site.locale].recent_posts | default: "Recent Posts" }}</h3>
+<h3 class="archive__subtitle">{{ ui.recent_posts | default: "Recent Posts" }}</h3>
 
-{% if paginator %}
+{% if lang == "hr" %}
+  {% assign posts = site.posts_hr | sort: "date" | reverse %}
+{% elsif paginator %}
   {% assign posts = paginator.posts %}
 {% else %}
   {% assign posts = site.posts %}

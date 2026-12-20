@@ -186,3 +186,46 @@ search: false
   padding: 8px 12px;
   font-size: $type-size-6;
 }
+
+/* Language switch (EN | HR) at the top right of the masthead. The switch sits
+   outside the GreedyNav element, which keeps a margin free for it, so the
+   menu script counts only the space left of the switch. */
+.masthead__menu {
+  position: relative;
+}
+
+.masthead__menu .greedy-nav {
+  margin-inline-end: 5.4rem;
+}
+
+.lang-switch {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 0;
+  display: inline-flex;
+  transform: translateY(-50%);
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  overflow: hidden;
+  font-family: $sans-serif-narrow;
+  font-size: $type-size-7;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.lang-switch__item {
+  padding: 0.45rem 0.6rem;
+  color: $masthead-link-color;
+  text-decoration: none;
+}
+
+a.lang-switch__item:hover,
+a.lang-switch__item:focus {
+  background: $navicon-link-color-hover;
+  color: $masthead-link-color-hover;
+}
+
+.lang-switch__item--current {
+  background: $masthead-link-color;
+  color: $background-color;
+}

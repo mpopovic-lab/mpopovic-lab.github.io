@@ -21,3 +21,20 @@ main:
   #   url: /collection-archive/
   # - title: "Sitemap"
   #   url: /sitemap/
+
+# Croatian menu, shown on the pages under /hr/
+main_hr:
+  - title: "Početna"
+    url: /hr/
+  - title: "Istraživanje"
+    url: /hr/research/
+  - title: "Tim"
+    url: /hr/team/
+  - title: "Projekti"
+    children:
+      - title: "PolyCell — IP-2026-1511"
+        url: /hr/projects/PolyCell_IP-2026-1511/
+  - title: "Publikacije"
+    url: /hr/publications/
+  - title: "Novosti"
+    url: /hr/posts/

@@ -1,0 +1,5 @@
+1. A. Tahaei, <u>M. Popović</u>. *Signature of mechanically induced cell extrusions in cell size distribution*, **arXiv**:2609.21702 (2026). [Preprint](https://arxiv.org/abs/2609.21702)
+2. A. Westfried, L. Garion, <u>M. Popović</u>, K. Keren. *Body-Axis Reorientation in Regenerating Hydra under Geometric Confinement*, **bioRxiv**. <a href="https://doi.org/10.64898/2026.06.25.734673">10.64898/2026.06.25.734673</a> (2026). [Preprint](https://doi.org/10.64898/2026.06.25.734673)
+3. A. Tahaei, A. Manna, <u>M. Popović</u>. *Cell divisions suppress dynamical correlations in solid tissues*, **arXiv**:2605.12109 (2026). [Preprint](https://arxiv.org/abs/2605.12109)
+4. M. F. Staddon, N. A. Dye, <u>M. Popović</u><sup>&#35;</sup>, F. Jülicher<sup>&#35;</sup>. *Cell proliferation maintains cell area polydispersity in the growing fruit fly wing epithelium*, **arXiv**:2601.14509 (2026). [Preprint](https://arxiv.org/abs/2601.14509)
+5. <u>M. Popović</u>, J. Prost, F. Jülicher. *Electrohydraulic activity of biological cells*, **arXiv**:2211.06909 (2022). [Preprint](https://arxiv.org/abs/2211.06909)

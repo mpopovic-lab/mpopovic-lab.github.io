@@ -124,10 +124,22 @@ author:
     of living tissues, asking how they fold, flow, and organize during
     development and regeneration through a combination of theoretical modeling,
     numerical simulations, and data analysis.
+  # Croatian text of the sidebar, shown on the pages under /hr/
+  bio_hr           : >-
+    Trenutačno sam voditelj istraživačke grupe na Institutu Max Planck za
+    fiziku kompleksnih sustava u Dresdenu i viši znanstveni suradnik na
+    Institutu Ruđer Bošković u Zagrebu. Moje istraživanje usmjereno je na
+    mehaniku bioloških tkiva, s posebnim zanimanjem za morfogenezu tkiva i
+    mehanička svojstva mekih amorfnih materijala. Proučavam fiziku živih
+    tkiva i pitam se kako se ona nabiru, teku i organiziraju tijekom razvoja
+    i regeneracije. Pritom kombiniram teorijsko modeliranje, numeričke
+    simulacije i analizu podataka.
   location         : "Zagreb, Croatia"
+  location_hr      : "Zagreb, Hrvatska"
   email            :
   links:
     - label: "Email"
+      label_hr: "E-pošta"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:popovic@irb.hr"
     - label: "Google Scholar"
@@ -141,6 +153,7 @@ author:
 footer:
   links:
    - label: "Email"
+     label_hr: "E-pošta"
      icon: "fas fa-fw fa-envelope-square"
      url: "mailto:popovic@irb.hr"
    - label: "Google Scholar"
@@ -314,3 +327,31 @@ defaults:
       comments: # true
       share: false
       related: true
+  # Croatian pages: everything in the folder hr/
+  - scope:
+      path: "hr"
+    values:
+      lang: hr
+      locale: hr-HR
+  # Croatian news posts: the collection _posts_hr
+  - scope:
+      path: ""
+      type: posts_hr
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: false
+      related: true
+      lang: hr
+      locale: hr-HR
+
+# Croatian version of the site
+# English pages and posts stay where they are. Each Croatian page lives in
+# hr/ and has the English address with /hr in front. Croatian news posts live
+# in _posts_hr/, under the file name of the English post, and set their own
+# permalink /hr/<english-address>/.
+collections:
+  posts_hr:
+    output: true
+    permalink: /hr/:name/

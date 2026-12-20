@@ -1,0 +1,20 @@
+{%- comment -%}
+  Team cards from _data/team.yml, with the role label in the page language.
+{%- endcomment -%}
+{%- include lang.html -%}
+<div class="team-roster">
+{%- for person in site.data.team %}
+  <article class="team-person">
+    <img class="team-avatar team-photo" src="{{ person.photo | relative_url }}" alt="{{ person.alt | default: person.name }}">
+    <div class="team-person__body">
+      <h2>{{ person.name }}</h2>
+      <p>{% if lang == "hr" %}{{ person.role_hr | default: person.role }}{% else %}{{ person.role }}{% endif %}</p>
+      <div class="team-affiliations" aria-label="{% if lang == "hr" %}{% if person.affiliations.size > 1 %}Ustanove{% else %}Ustanova{% endif %}{% else %}{% if person.affiliations.size > 1 %}Affiliations{% else %}Affiliation{% endif %}{% endif %}">
+        {%- for aff in person.affiliations %}
+        <span class="team-affiliation team-affiliation--{{ aff }}">{% if aff == "mpi" %}MPI-PKS · Dresden{% elsif aff == "irb" %}IRB · Zagreb{% endif %}</span>
+        {%- endfor %}
+      </div>
+    </div>
+  </article>
+{% endfor -%}
+</div>

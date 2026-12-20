@@ -1,0 +1,11 @@
+{%- comment -%}
+  Prints include.date in the language of the page. Croatian month names
+  come from `months` in _data/ui-text.yml.
+{%- endcomment -%}
+{%- if lang == "hr" and ui.months -%}
+  {%- assign month_index = include.date | date: "%-m" | minus: 1 -%}
+  {{- include.date | date: "%-d." }} {{ ui.months[month_index] }} {{ include.date | date: "%Y." -}}
+{%- else -%}
+  {%- assign date_format = site.date_format | default: "%B %-d, %Y" -%}
+  {{- include.date | date: date_format -}}
+{%- endif -%}

@@ -2183,3 +2183,62 @@ bg-BG:
 # Another locale
 # --------------
 #
+
+# Croatian
+# --------
+# site_title, language_label and months are additions of this site: the site
+# title in the masthead, the label of the language switch, and the month
+# names (genitive) used for dates.
+hr: &DEFAULT_HR
+  site_title                 : "Osobna stranica"
+  language_label             : "Jezik"
+  months                     : ["siječnja", "veljače", "ožujka", "travnja", "svibnja", "lipnja", "srpnja", "kolovoza", "rujna", "listopada", "studenoga", "prosinca"]
+  skip_links                 : "Preskoči poveznice"
+  skip_primary_nav           : "Preskoči na glavnu navigaciju"
+  skip_content               : "Preskoči na sadržaj"
+  skip_footer                : "Preskoči na podnožje"
+  page                       : "Stranica"
+  pagination_previous        : "Prethodna"
+  pagination_next            : "Sljedeća"
+  breadcrumb_home_label      : "Početna"
+  breadcrumb_separator       : "/"
+  menu_label                 : "Otvori izbornik"
+  search_label               : "Otvori pretragu"
+  toc_label                  : "Na ovoj stranici"
+  ext_link_label             : "Izravna poveznica"
+  less_than                  : "manje od"
+  minute_read                : "min čitanja"
+  share_on_label             : "Podijeli na"
+  meta_label                 :
+  tags_label                 : "Oznake:"
+  categories_label           : "Kategorije:"
+  date_label                 : "Objavljeno:"
+  comments_label             : "Ostavite komentar"
+  comments_title             : "Komentari"
+  more_label                 : "Saznajte više"
+  related_label              : "Moglo bi vas zanimati"
+  follow_label               : "Pratite:"
+  feed_label                 : "Feed"
+  powered_by                 : "Pokreću"
+  website_label              : "Web-stranica"
+  email_label                : "E-pošta"
+  recent_posts               : "Najnovije objave"
+  undefined_wpm              : "Parametar words_per_minute nije definiran u _config.yml"
+  comment_form_info          : "Vaša adresa e-pošte neće biti objavljena. Obavezna polja su označena"
+  comment_form_comment_label : "Komentar"
+  comment_form_md_info       : "Markdown je podržan."
+  comment_form_name_label    : "Ime"
+  comment_form_email_label   : "Adresa e-pošte"
+  comment_form_website_label : "Web-stranica (neobavezno)"
+  comment_btn_submit         : "Pošalji komentar"
+  comment_btn_submitted      : "Poslano"
+  comment_success_msg        : "Hvala na komentaru! Bit će prikazan na stranici nakon odobrenja."
+  comment_error_msg          : "Došlo je do pogreške pri slanju. Provjerite jesu li sva obavezna polja ispunjena i pokušajte ponovno."
+  loading_label              : "Učitavanje..."
+  search_label_text          : "Unesite pojam za pretragu..."
+  search_placeholder_text    : "Unesite pojam za pretragu..."
+  search_algolia_no_results  : "Nema rezultata"
+  results_found              : "Pronađenih rezultata"
+  back_to_top                : "Povratak na vrh"
+hr-HR:
+  <<: *DEFAULT_HR

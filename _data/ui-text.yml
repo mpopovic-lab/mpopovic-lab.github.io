@@ -2186,11 +2186,13 @@ bg-BG:
 
 # Croatian
 # --------
-# site_title, language_label and months are additions of this site: the site
-# title in the masthead, the label of the language switch, and the month
-# names (genitive) used for dates.
+# site_title, site_description, language_label and months are additions of
+# this site: the site title in the masthead, the description for search
+# engines, the label of the language switch, and the month names (genitive)
+# used for dates.
 hr: &DEFAULT_HR
-  site_title                 : "Osobna stranica"
+  site_title                 : "Marko Popović · Fizika živih sustava"
+  site_description           : "Marko Popović i njegova grupa proučavaju kako se živa tkiva nabiru, teku i organiziraju tijekom razvoja i regeneracije, kombinirajući teoriju, simulacije i analizu podataka."
   language_label             : "Jezik"
   months                     : ["siječnja", "veljače", "ožujka", "travnja", "svibnja", "lipnja", "srpnja", "kolovoza", "rujna", "listopada", "studenoga", "prosinca"]
   skip_links                 : "Preskoči poveznice"

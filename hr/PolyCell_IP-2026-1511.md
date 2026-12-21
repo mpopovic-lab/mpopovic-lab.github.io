@@ -4,7 +4,7 @@ title: "Mehanika epitelnih tkiva s heterogenom veličinom stanica"
 permalink: /hr/projects/PolyCell_IP-2026-1511/
 author_profile: false
 classes: wide
-excerpt: "Istraživački projekt koji financira HRZZ o tome kako razlike u veličini stanica oblikuju organizaciju i mehaniku epitelnih tkiva."
+excerpt: "Istraživački projekt Hrvatske zaklade za znanost o tome kako razlike u veličini stanica oblikuju organizaciju i mehaniku epitelnih tkiva."
 ---
 
 <div class="grant-hero">
@@ -16,7 +16,7 @@ excerpt: "Istraživački projekt koji financira HRZZ o tome kako razlike u veli�
   <div class="grant-hero__content">
     <p class="grant-kicker">Hrvatska zaklada za znanost · Istraživački projekti IP-2026</p>
     <h2>Kako raznolikost veličine stanica mijenja živi materijal?</h2>
-    <p>Epitelna tkiva moraju ostati mehanički cjelovita dok njihove stanice rastu, dijele se, mijenjaju oblik i preslaguju se. Ovaj projekt heterogenost veličine stanica promatra kao fizikalni kontrolni parametar i pita kako ona mijenja uređenost, stabilnost i tečenje tkiva.</p>
+    <p>Epitelna tkiva moraju ostati mehanički cjelovita dok njihove stanice rastu, dijele se, mijenjaju oblik i preslaguju se. U ovom projektu heterogenost veličine stanica promatramo kao fizikalni kontrolni parametar i pitamo se kako ona mijenja uređenost, stabilnost i tečenje tkiva.</p>
     <div class="grant-meta" aria-label="Podaci o projektu">
       <div><span>Voditelj projekta</span><strong>Marko Popović</strong></div>
       <div><span>Ustanova domaćin</span><strong>Institut Ruđer Bošković</strong></div>
@@ -30,7 +30,7 @@ excerpt: "Istraživački projekt koji financira HRZZ o tome kako razlike u veli�
 
 ## Pregled projekta
 
-Većina modela mehanike epitela pretpostavlja da su stanice približno jednake veličine. Stvarna tkiva su drukčija: varijabilnost neprestano nastaje rastom stanica, diobom, delaminacijom i odgovorima na lokalne biokemijske i mehaničke signale. U drugim mekim materijalima usporediva raznolikost veličina može promijeniti kristalizaciju, taljenje, razdvajanje faza, nastanak stakla i mehaničku stabilnost. Njezina uloga u živim tkivima znatno je slabije istražena.
+Većina modela mehanike epitela pretpostavlja da su stanice približno jednake veličine. Stvarna su tkiva drukčija: varijabilnost neprestano nastaje rastom, diobom i delaminacijom stanica te njihovim odgovorima na lokalne biokemijske i mehaničke signale. U drugim mekim materijalima usporediva raznolikost veličina može promijeniti kristalizaciju, taljenje, razdvajanje faza, nastanak stakla i mehaničku stabilnost. Njezina uloga u živim tkivima znatno je slabije istražena.
 
 U projektu ćemo razviti kvantitativnu teoriju epitelnih tkiva s heterogenom veličinom stanica. Pomoću verteks-modela, metoda statističke fizike i numeričkih simulacija povezat ćemo varijabilnost na razini stanica s organizacijom i mehaničkom funkcijom na skali tkiva.
 

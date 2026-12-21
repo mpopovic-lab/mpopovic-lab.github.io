@@ -2192,7 +2192,7 @@ bg-BG:
 # used for dates.
 hr: &DEFAULT_HR
   site_title                 : "Marko Popović · Fizika živih sustava"
-  site_description           : "Marko Popović i njegova grupa proučavaju kako se živa tkiva nabiru, teku i organiziraju tijekom razvoja i regeneracije, kombinirajući teoriju, simulacije i analizu podataka."
+  site_description           : "Marko Popović i njegova grupa proučavaju kako se živa tkiva nabiru, kako teku i kako se organiziraju tijekom razvoja i regeneracije, kombinirajući teoriju, simulacije i analizu podataka."
   language_label             : "Jezik"
   months                     : ["siječnja", "veljače", "ožujka", "travnja", "svibnja", "lipnja", "srpnja", "kolovoza", "rujna", "listopada", "studenoga", "prosinca"]
   skip_links                 : "Preskoči poveznice"
